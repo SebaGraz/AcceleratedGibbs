@@ -1,0 +1,15 @@
+regime,I,kappa_hat,source
+1,100,5.059888898103074,preliminary GS run
+1,200,12.889721314331098,preliminary GS run
+1,500,25.728666638627903,preliminary GS run
+1,1000,46.11636267253648,preliminary GS run
+1,2000,94.96870742839045,preliminary GS run
+1,5000,222.07725546230336,preliminary GS run
+1,10000,462.83279288473676,preliminary GS run
+2,100,51.38524147447671,GS runs of the script
+2,200,86.61666308722873,GS runs of the script
+2,500,127.30513424932676,GS runs of the script
+2,1000,132.82427698447225,GS runs of the script
+2,2000,217.73503572765168,GS runs of the script
+2,5000,399.3343973868922,GS runs of the script
+2,10000,462.83279288473676,preliminary GS run (the dataset of Regime 1)
